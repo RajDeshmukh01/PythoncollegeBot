@@ -1,0 +1,34 @@
+[
+  {"intent": "admissions", "question": "How do I apply for admission?", "answer": "Visit the Admission Office in Block C, Ground Floor, or apply online through the student portal at college.edu/admissions. Required documents: 10th and 12th marksheets, transfer certificate, ID proof, and passport photos."},
+  {"intent": "admissions", "question": "What is the last date for admission?", "answer": "Admission deadlines are announced on the college website each academic year. Typically, admissions open in May and close by July. Please check the official portal for current dates."},
+  {"intent": "admissions", "question": "What are the eligibility criteria for admission?", "answer": "Minimum 50% aggregate in 12th standard (PCM/PCB/Commerce depending on the program). Some courses require entrance exam scores. Check the prospectus for course-specific requirements."},
+  {"intent": "admissions", "question": "What documents are required for admission?", "answer": "You need: 10th marksheet, 12th marksheet, transfer certificate, character certificate, migration certificate (if applicable), 4 passport photos, Aadhar card copy, and entrance exam scorecard (if applicable)."},
+
+  {"intent": "exams", "question": "When are the exams scheduled?", "answer": "Exam schedules are released 2 weeks before exams on the student portal and notice boards. Semester exams are typically held in November–December and April–May."},
+  {"intent": "exams", "question": "How can I get my hall ticket?", "answer": "Hall tickets are available for download on the student portal 1 week before exams. Log in with your student ID and navigate to 'Examinations > Hall Ticket'."},
+  {"intent": "exams", "question": "What is the passing criteria?", "answer": "Students must score a minimum of 40% in each subject (theory and practical separately). Internal assessment counts for 30% and semester exams for 70%."},
+  {"intent": "exams", "question": "How do I apply for re-evaluation?", "answer": "Re-evaluation applications must be submitted within 10 days of result declaration. Visit the Exam Cell in Block B with your hall ticket and a fee of Rs. 500 per subject."},
+
+  {"intent": "fees", "question": "How do I pay college fees?", "answer": "Fees can be paid online via the student portal (Net Banking / UPI / Debit Card) or in cash/DD at the Accounts Office in Block B, First Floor. Fee receipts are generated automatically."},
+  {"intent": "fees", "question": "What is the fee structure?", "answer": "Fee structures vary by program. Engineering: ~Rs. 1.2L/year, Commerce: ~Rs. 60K/year, Arts: ~Rs. 45K/year. Detailed breakdowns are available in the Accounts Office or the student portal."},
+  {"intent": "fees", "question": "Are scholarships available?", "answer": "Yes! Government scholarships (EBC, OBC, SC/ST) are available. Merit scholarships are awarded to students with >85% aggregate. Contact the scholarship cell in Block B for application details."},
+  {"intent": "fees", "question": "What is the last date to pay fees?", "answer": "Fees for Semester 1 are due by August 15 and Semester 2 by January 15. A fine of Rs. 50/day is charged for late payments. Contact the Accounts Office for installment options."},
+
+  {"intent": "facilities", "question": "Where is the library?", "answer": "The library is located in Block A, Ground Floor. It is open from 8:00 AM to 7:00 PM on all working days. The library has over 20,000 books, digital resources, and study rooms."},
+  {"intent": "facilities", "question": "Where is the cafeteria?", "answer": "The cafeteria is in Block D, open from 8:00 AM to 6:00 PM. It serves breakfast, lunch, and snacks. There is also a juice corner and a stationery shop nearby."},
+  {"intent": "facilities", "question": "Are there sports facilities?", "answer": "Yes! The sports complex is behind Block E, open 6:00 AM to 8:00 PM. Facilities include: cricket ground, football field, basketball/volleyball courts, badminton courts, and a gymnasium."},
+  {"intent": "facilities", "question": "Are computer labs available?", "answer": "Computer labs are in Block A, 2nd and 3rd Floor, with 120+ systems. Available from 9:00 AM to 5:00 PM on working days. Wi-Fi is available throughout the campus."},
+  {"intent": "facilities", "question": "Is there a hostel?", "answer": "Yes, separate hostels for boys and girls are available on campus. Contact the Hostel Warden Office in Block F or email hostel@college.edu for room availability and fees."},
+
+  {"intent": "clubs", "question": "What clubs are available?", "answer": "We have 15+ active clubs: Technical Club, Coding Club, Robotics Club, Drama Club, Music Club, Dance Club, Photography Club, NSS, NCC, Debate Club, and Sports Club. Recruitments happen at the start of each academic year."},
+  {"intent": "clubs", "question": "How do I join a club?", "answer": "Club recruitments are held during the first month of the academic year. Watch the notice board and student portal for announcements. Attend the open-house sessions and register via the club's form."},
+  {"intent": "clubs", "question": "When are college fests held?", "answer": "The annual techno-cultural fest 'Crescendo' is held in February. Inter-college sports tournaments are in March. The science exhibition and project expo are in October–November."},
+
+  {"intent": "faculty", "question": "How do I contact my professor?", "answer": "Faculty contact details (email and office hours) are listed on the college website under 'Faculty Directory'. You can also visit the department office during working hours (10 AM – 4 PM)."},
+  {"intent": "faculty", "question": "Where is the principal's office?", "answer": "The Principal's Office is in Block B, Second Floor. Office hours are 10:00 AM to 3:00 PM on working days. You can book an appointment via the admin office."},
+
+  {"intent": "general", "question": "What are the college timings?", "answer": "College is open Monday to Saturday from 9:00 AM to 5:00 PM. The college remains closed on Sundays and public holidays."},
+  {"intent": "general", "question": "Is the college affiliated to a university?", "answer": "Yes, the college is affiliated to the State University and approved by AICTE and UGC. All degrees are recognized by the Association of Indian Universities (AIU)."},
+  {"intent": "general", "question": "What is the address of the college?", "answer": "123, College Road, Near City Center, Pune – 411001, Maharashtra. For GPS: search 'City College Pune'. Bus routes 5, 12, and 27 stop at the college gate."},
+  {"intent": "general", "question": "How do I get a bonafide certificate?", "answer": "Apply for a bonafide certificate at the Admin Office (Block B, First Floor) with your student ID. It is issued within 2 working days. Cost: Rs. 50. You can also apply online via the student portal."}
+]
